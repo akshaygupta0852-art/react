@@ -1,0 +1,86 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color: #111;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.parent{
+    display : flex;
+    flex-wrap : wrap;
+    gap: 20px;
+}
+.card{
+    background-color: #ffffff;
+    width: 240px;
+    border-radius: 10px;
+    padding: 20px;
+    box-sizing: border-box;
+}
+.top{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.top img{
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    object-fit: contain;
+    border: 1px solid #fddffd;
+}
+.top button{
+    border-radius: 3px;
+    border: none;
+    padding: 5px 9px;
+    background-color: #111;
+    color: white;
+}
+.mid-top{
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+}
+.mid-top span{
+    font-size: 12px;
+    color: gray;
+}
+.mid-bottom{
+    height: 100px;
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.mid-bottom div{
+    display: flex;
+    gap: 5px;
+}
+hr{
+    margin-top: 10px;
+}
+.bottom{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.bottom div{
+    display: flex;
+    flex-direction: column;
+}
+.bottom div span{
+    font-size: 12px;
+    color: gray;
+}
+.bottom button{
+    background-color: black;
+    color: #ffffff;
+    padding: 7px 5px;
+    border-radius: 7px;
+    cursor: pointer;
+}
