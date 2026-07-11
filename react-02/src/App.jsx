@@ -1,8 +1,11 @@
 import React from 'react'
+import Section1 from './pages/Section1'
 
 const App = () => {
   return (
-    <div>App</div>
+    <div>
+      <Section1 />
+    </div>
   )
 }
 
