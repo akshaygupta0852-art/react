@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+*::-webkit-scrollbar{
+    display: none;
+    appearance: none;
+}
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+    cursor: pointer;
+}
